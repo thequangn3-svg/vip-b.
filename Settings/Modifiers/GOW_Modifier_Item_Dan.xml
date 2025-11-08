@@ -1,0 +1,183 @@
+<ModifierDefs><List>
+<!-- day/600 -->
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_1" Type="Normal">
+		<DisplayName>Tham huyết đan</DisplayName>
+		<Desc>Nội trong 3 ngày ngũ duy toàn bộ tăng 10 thành.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>10,10,10,10,10</BaseFive>
+	</Modifier> 
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_2" Type="Normal">
+		<DisplayName>Dưỡng mệnh đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng sức khỏe khôi phục.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="RecoveryPower" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_3" Type="Normal">
+		<DisplayName>Thanh tâm đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tâm tình, tâm cảnh.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="800"/>
+			<li Name="MindStateBaseValue" AddV="200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_4" Type="Normal">
+		<DisplayName>Cực tâm đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ hạ thấp tâm tình, tâm cảnh.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="-800"/>
+			<li Name="MindStateBaseValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_5" Type="Normal">
+		<DisplayName>Trí tuệ đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tốc độ tiếp thu học tập.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="IntelligenceSkillEXPConstant" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_6" Type="Normal">
+		<DisplayName>Ngộ tính đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng năng lực lĩnh ngộ ngộ tính.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="InspirationCoefficient" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_7" Type="Normal">
+		<DisplayName>Cảm ứng đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng năng lực cảm ứng, thăm dò.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="ExperienceFindSpeedAddV" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_8" Type="Normal">
+		<DisplayName>Luyện bảo đan</DisplayName>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tốc độ luyện bảo.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="FabaoMake_SpeedAddV" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_9" Type="Normal">
+		<DisplayName>Ngũ hành đan[Kim]</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Kim</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_10" Type="Normal">
+		<DisplayName>Ngũ hành đan[Mộc]</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Mộc</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToMu" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_11" Type="Normal">
+		<DisplayName>Ngũ hành đan[Thủy]</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Thủy</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToShui" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_12" Type="Normal">
+		<DisplayName>Ngũ hành đan[Hỏa]</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Hỏa</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_13" Type="Normal">
+		<DisplayName>Ngũ hành đan[Thổ]</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Thổ</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToTu" AddP="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_14" Type="Normal">
+		<DisplayName>Linh lực đan</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu linh lực tiêu hao thi triển thần thông</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="-10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Item_Forge_Dan_15" Type="Normal">
+		<DisplayName>Hồi chiêu đan</DisplayName>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thi triển thần thông thời gian hồi chiêu.</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-10"/>
+		</Properties>
+	</Modifier>
+	
+</List></ModifierDefs>

@@ -1,0 +1,97 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<ThingName>[color=#00FF00]Thanh Diễm[/color]</ThingName>
+		<Desc>[color=#00FF00][Nhất phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+		<TexPath>Spr/Icon/Other/flame1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_2" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Nhị phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_3" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Tam phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_4" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Tứ phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_5" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Ngũ phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_6" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Lục phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_7" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Thất phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_8" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Bát phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Blue_9" Parent="Item_Forge_Craft_Equip_Flame_Blue_1">
+		<Desc>[color=#00FF00][Cửu phẩm thanh diễm][/color] - Một loại xinh đẹp thân thiện thần hỏa. Sử dụng trong luyện khí có thể đem lại hiệu quả bất ngờ. Không nghi ngờ đây là thần liệu trân bảo của luyện khí tiên sư chính tông.</Desc>
+	</ThingDef>
+
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<ThingName>[color=#FF00FF]Tử Diễm[/color]</ThingName>
+		<Desc>[color=#FF00FF][Nhất phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+		<TexPath>Spr/Icon/Other/flame2.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_2" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Nhị phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_3" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Tam phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_4" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Tứ phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_5" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Ngũ phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_6" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Lục phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_7" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Thất phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_8" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Bát phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Equip_Flame_Purple_9" Parent="Item_Forge_Craft_Equip_Flame_Purple_1">
+		<Desc>[color=#FF00FF][Cửu phẩm tử diễm][/color] - Một khí tức tà ác u huyễn thần hỏa. Lây nhiễm khí tức bảo vật có thể tạo ra biến dị khó lường. Không nghi ngờ đây là thần liệu trân bảo của ma đạo luyện khí sư.</Desc>
+	</ThingDef>
+
+</List></ThingDefs>

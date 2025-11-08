@@ -1,0 +1,43 @@
+﻿<FeatureDefs><List>
+	
+		<Feature Name="GOW_999" Type="Normal">
+		<DisplayName>Ma huyết giả</DisplayName>
+		<Desc>此人身体中有稀薄的魔族血脉，这让[IT]对内气敏感。但也让[IT]的心境易受波动。</Desc>
+		<Close><!--亲近特性-->
+			<li>DragonBlood</li>
+			<li>DemonBlood</li>
+		</Close>
+		<ModifierDef>
+			<Properties>								
+				<li Name="NpcFight_FabaoNum" AddP="6"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="GOW_888" Type="Normal">
+		<DisplayName>Hỗn độn chi thể</DisplayName>
+		<Desc>Thiên địa hỗn độn thai nghén thể chất</Desc>
+		<Close><!--亲近特性-->
+			<li>DragonBlood</li>
+			<li>DemonBlood</li>
+			<li>SonOfDestiny</li>
+		</Close>
+		<ModifierDef>
+			<BaseFive>0,0,5,5,5</BaseFive>
+			<Properties>								
+				<li Name="MoveSpeed" AddP="2"/>
+				<li Name="MaxAge" AddV="500"/>
+				<li Name="GodPenaltyAddV" AddV="-50"/>
+			</Properties>
+			<Skills>
+				<li Name="Qi" Level="15"/>
+				<li Name="DanQi" Level="15"/>
+				<li Name="Fight" Level="15"/>
+				<li Name="Manual" Level="15"/>
+				<li Name="Medicine" Level="15"/>
+			</Skills>
+		</ModifierDef>
+	</Feature>
+			
+		
+</List></FeatureDefs>

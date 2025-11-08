@@ -1,0 +1,68 @@
+﻿<Properties><List>
+	
+	<Property Name="GOW_Property_GodBuff_Hang">
+		<DisplayName>[color=#FF6600]Hỗn Độn: Vô Địch[/color]</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<BaseValue>1</BaseValue>
+	</Property>
+	<Property Name="GOW_Property_GodBuff_Dao">
+		<DisplayName>[color=#FF6600]Hỗn Độn: Ngộ Đạo[/color]</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<BaseValue>1</BaseValue>
+	</Property>
+	<Property Name="GOW_Property_GodBuff_Bao">
+		<DisplayName>[color=#FF6600]Hỗn Độn: Pháp Bảo[/color]</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<BaseValue>1</BaseValue>
+	</Property>
+	<Property Name="GOW_Property_GodBuff_Thuat">
+		<DisplayName>[color=#FF6600]Hỗn Độn: Pháp Thuật[/color]</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<BaseValue>1</BaseValue>
+	</Property>
+	<Property Name="GOW_Property_GodBuff_Linh">
+		<DisplayName>[color=#FF6600]Hỗn Độn: Hấp Linh[/color]</DisplayName>
+		<ShowInUI>0</ShowInUI>	
+		<BaseValue>1</BaseValue>
+	</Property>
+
+
+
+
+
+
+	<!--NPC灵气最大值-->
+	<Property Name="NpcLingMaxValue">
+		<DisplayName>灵气最大值</DisplayName>
+		<DisplayValue>{0:N2}</DisplayValue>
+		<Desc>角色的灵气最大值。</Desc>
+		<ShowInUI>1</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>
+		
+		<BaseValue>500</BaseValue>
+		<MinValue>99</MinValue> 
+		<MaxValue>999999999</MaxValue> 
+		<PracticeStage Base="1" Addion="0"/>
+		<Functions>
+			<li Name="Meridian" Weight="1"/>
+		</Functions>
+		<FiveBase>
+			<li Name="Perception" Weight="0.1" Base="0.6" Addion="0.08"/>
+			<li Name="Physique" Weight="0.25" Base="0.4" Addion="0.12"/>
+			<li Name="Intelligence" Weight="0.25" Base="0.4" Addion="0.12"/>
+		</FiveBase>
+		<Skills>
+			<li Name="Qi" Weight="0.4" Base="0.4" Addion="0.06"/>
+		</Skills>
+	</Property>
+
+	<Property Name="YaoShou_BaseLing">
+		<DisplayName>妖兽灵气值壳属性</DisplayName>
+		<Desc>妖兽灵气值壳属性</Desc>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>	
+		<BaseValue>1</BaseValue>
+		<MaxValue>999999999</MaxValue> 
+	</Property>
+	
+</List></Properties>

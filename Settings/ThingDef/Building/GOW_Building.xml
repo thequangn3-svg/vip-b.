@@ -1,0 +1,262 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Building" Name="GOW_Building_Storage" Parent="FurnitureBase">	
+		<ThingName>Storage</ThingName>
+		<Desc>[color=#CD2626]Một cái đặc thù hòm chứa đồ, có thể đem vật phẩm lưu trữ vào trong.[/color]</Desc>
+		<Beauty>36</Beauty>
+		<Rate>12</Rate>
+		<TexPath>Spr\Building\Storage.png</TexPath>
+		<TexScale>1.3</TexScale>
+		<ClassName>GOW_Lua_Storage</ClassName>
+		<Flammability>
+			<Flammability>-1</Flammability>
+		</Flammability>
+		<ColliderKind>NoPass</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[1],
+			</Data>
+			<Offset>
+				<y>0.1</y>
+				<x>-0.02</x>
+			</Offset>
+		</Collider>
+		<Building>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<CanMakeRoom>0</CanMakeRoom>
+			<BePackage>0</BePackage>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<IsVirtualBuilding>1</IsVirtualBuilding>
+			<DontRemoveVirtual>1</DontRemoveVirtual>
+			<HelperClass>BuildingHelperFengshui</HelperClass>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>2.86</y>
+				<z>0.5</z>
+			</SnowRenderData>
+		</Building>
+		<Light>
+			<Value>50</Value>
+			<Failing>3</Failing>
+			<FailRadius>3</FailRadius>
+			<Radius>3</Radius>
+			<Color>31CCFFC6</Color>
+		</Light>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="GOW_Building_Inventory" Parent="FurnitureBase">	
+		<ThingName>Inventory</ThingName>
+		<Desc>[color=#CD2626]Một cái đặc thù hòm chứa đồ, dùng để lưu trữ nguyên vật liệu chế tạo.[/color]</Desc>
+		<Beauty>36</Beauty>
+		<Rate>12</Rate>
+		<TexPath>Spr\Building\Storage.png</TexPath>
+		<TexScale>1.3</TexScale>
+		<ClassName>GOW_Lua_Inventory</ClassName>
+		<Flammability>
+			<Flammability>-1</Flammability>
+		</Flammability>
+		<ColliderKind>NoPass</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[1],
+			</Data>
+			<Offset>
+				<y>0.1</y>
+				<x>-0.02</x>
+			</Offset>
+		</Collider>
+		<Building>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<CanMakeRoom>0</CanMakeRoom>
+			<BePackage>0</BePackage>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<IsVirtualBuilding>1</IsVirtualBuilding>
+			<DontRemoveVirtual>1</DontRemoveVirtual>
+			<HelperClass>BuildingHelperFengshui</HelperClass>
+			<SnowRenderData>
+				<x>2.4</x>
+				<y>2.86</y>
+				<z>0.5</z>
+			</SnowRenderData>
+		</Building>
+		<Light>
+			<Value>50</Value>
+			<Failing>3</Failing>
+			<FailRadius>3</FailRadius>
+			<Radius>3</Radius>
+			<Color>31CCFFC6</Color>
+		</Light>
+	</ThingDef>
+
+
+
+
+
+
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_1">
+		<ThingName></ThingName>
+		<Desc></Desc>
+		<TexPath>Spr\YaoShou\1.png</TexPath>
+		<TexScale>0.5</TexScale>
+		<SelectAble>1</SelectAble>
+		<ColliderKind>NoPass</ColliderKind>
+		<BlockLight>0</BlockLight>
+		<CastShadow>0</CastShadow>
+		<MaxHitPoints>7200</MaxHitPoints>
+		<Beauty>36</Beauty>
+		<Rate>12</Rate>
+		<Collider>
+			<Data>
+			[3]
+			</Data>
+			<Offset>
+				<y>0.2</y>
+				<x>-0.05</x>
+			</Offset>	
+		</Collider>
+		<Harvest>
+			<DropItems>
+			</DropItems>  
+		</Harvest>
+		<Building>
+			<BePackage>0</BePackage>
+			<BePackage>1</BePackage>
+			<IsVirtualBuilding>0</IsVirtualBuilding>
+			<DontRemoveVirtual>1</DontRemoveVirtual>
+			<CanMakeRoom>0</CanMakeRoom>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>
+		</Building>
+	</ThingDef>	
+	
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_2" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\2.png</TexPath>
+		<TexScale>1</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_3" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\3.png</TexPath>
+		<TexScale>1</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_4" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\4.png</TexPath>
+		<TexScale>1</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_5" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\5.png</TexPath>
+		<TexScale>1</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_6" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\6.png</TexPath>
+		<TexScale>1</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_7" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\7.png</TexPath>
+		<TexScale>0.5</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_8" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\8.png</TexPath>
+		<TexScale>0.5</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="GOW_Building_MiniBoss_ThuHa_9" Parent="GOW_Building_MiniBoss_ThuHa_1">
+		<TexPath>Spr\YaoShou\9.png</TexPath>
+		<TexScale>0.5</TexScale>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		<Offset>
+			<y>0.2</y>
+			<x>-0.05</x>
+		</Offset>	
+		</Collider>
+	</ThingDef>	
+
+</List></ThingDefs>	

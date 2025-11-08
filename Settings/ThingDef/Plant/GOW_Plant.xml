@@ -1,0 +1,98 @@
+﻿<ThingDefs><List>	
+
+	<ThingDef Type="Plant" Name="GOW_Plant_Base" Parent="TreeGinkgo">
+		<Tags>
+		</Tags>
+		<ThingName>Biến dị linh thụ</ThingName>
+		<TexPath>
+		res/Sprs/scene_TemperateForest_plant/scene_yangshu001;
+		res/Sprs/scene_TemperateForest_plant/scene_songshu001;
+		res/Sprs/scene_TemperateForest_plant/scene_lishu001a;
+		res/Sprs/scene_TemperateForest_plant/scene_yinxing001
+		</TexPath>
+		<Desc>Biến dị linh thụ, có mỏng manh kim loại tính, không biết cụ thể đã xảy ra cái gì biến dị.</Desc>
+		<Beauty>36</Beauty>
+		<Rate>11</Rate>
+		<MaxHitPoints>2100</MaxHitPoints>
+		<ElementKind>None</ElementKind>
+		<Plant>
+			<RipedTexPath></RipedTexPath>
+			<HarvestedTexPath></HarvestedTexPath>
+			<LeaflessTexPath></LeaflessTexPath>  
+			<GlowTexPath>res/Sprs/scene_sp/scene_yangshu001_sp</GlowTexPath>
+			<GlowTexPath></GlowTexPath>	 
+			<SnowedTexPath></SnowedTexPath> 
+			<VisualSizeMin>0.3</VisualSizeMin>
+			<VisualSizeMax>0.8</VisualSizeMax>	
+			<LifespanFraction>20000</LifespanFraction>
+			<GrowDays>128</GrowDays>
+			<HarvestDays>128</HarvestDays>
+			
+			<LingMin>49</LingMin>
+			<LingMax>500</LingMax>
+			
+			<SnowRenderData>
+				<x>2.16</x>
+				<y>3.95</y>
+				<z>2</z>
+			</SnowRenderData>
+		</Plant>
+		
+		<Harvest>  
+			<HarvestWork>120</HarvestWork> 
+			<DropWork>650</DropWork>   	
+			
+			<HarvestTag>
+				<li>Cut</li>
+				<li>StandCollection</li>
+			</HarvestTag> 
+			
+			<HarvestItems>
+			</HarvestItems>
+			
+			<DropItems>
+			</DropItems> 
+		</Harvest>
+		<Ling>
+			<AddionLing>55</AddionLing>
+			<AddionRadius>5</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>5</AddionFailRadius>
+			
+			<Attenuation>0.05</Attenuation>
+			<Absorption>0.4</Absorption>
+			<Accommodate>40</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>15</Value>         
+			<Radius>5</Radius>
+			<Failing>0.9</Failing>
+			<FailRadius>2</FailRadius>
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Plant" Name="GOW_Plant_1" Parent="GOW_Plant_Base">
+		<ThingName>Biến dị linh thụ [Vô]</ThingName>
+		<Desc>Biến dị linh thụ, thế nhưng không chứa một tia thuộc tính, không biết cụ thể đã xảy ra cái gì biến dị.</Desc>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Harvest>  
+			<HarvestWork>120</HarvestWork> 
+			<DropWork>650</DropWork>   				
+			<HarvestTag>
+				<li>Cut</li>
+				<li>StandCollection</li>
+			</HarvestTag> 			
+			<HarvestItems>
+			</HarvestItems>			
+			<DropItems>
+			</DropItems> 
+		</Harvest>
+	</ThingDef>
+
+	<ThingDef Type="Plant" Name="GOW_Plant_Miniboss_MocLinh" Parent="GOW_Plant_1">
+		<ClassName>GOW_Lua_Plant_MiniBoss_MocLinh</ClassName>
+	</ThingDef>	
+
+</List></ThingDefs>

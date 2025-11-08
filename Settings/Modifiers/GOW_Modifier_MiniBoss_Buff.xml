@@ -1,0 +1,76 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_spawn" Type="Normal">
+		<DisplayName>Yêu linh buông xuống</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>GOW_Lua_MiniBoss_Buff</LuaClassName>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_Shield" Type="Normal">
+		<DisplayName>Nguyên linh thuẫn</DisplayName>
+		<Desc></Desc>
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>GOW_Lua_MiniBoss_Shield</LuaClassName>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_SafeGuard" Type="Normal">
+		<DisplayName>Phong ấn</DisplayName>
+		<Desc>[size=10][color=#D06508]Trong quá trình diễn ra khiêu chiến, ngoại môn sẽ nhận lấy trạng thái phong ấn, như là một cách để bảo hộ.[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>GOW_Lua_MiniBoss_SafeGuard</LuaClassName>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_MocLinh" Type="Normal">
+		<DisplayName>Linh lực lưu thất</DisplayName>
+		<Desc>[size=10][color=#D06508]Phụ cận có yêu linh lưu lại hồi linh thảo, thong thả rút ra tự thân linh lực giá trị[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>10</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/MuShield" Bip="Bip001 Spine"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Life/LifeImpactTiny" Bip="Bip001 Spine"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_ThuyLao" Type="Normal">
+		<DisplayName>Thủy lao phược địa</DisplayName>
+		<Desc>[size=10][color=#D06508]Yêu linh thủy hệ kỹ năng giam cầm, không thể di động, đổi lại gia tăng nhân vật phòng ngự, hạ thấp thương tổn[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>50</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Lua_Modifier_MiniBoss_ThuyLao</LuaClassName>
+		<Properties>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ShuiShield" Bip="Bip001 Spine"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Frost/FrostImpactTiny" Bip="Bip001 Spine"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_MiniBoss_NhienHon" Type="Normal">
+		<DisplayName>Nhiên hồn thuật</DisplayName>
+		<Desc>[size=10][color=#D06508]Trạng thái chiến đấu có tỷ lệ sử pháp bảo công kích phản chủ, cũng có tỷ lệ rơi xuống hoặc là trực tiếp bạo toái.[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>GOW_Lua_Modifier_MiniBoss_NhienHon</LuaClassName>
+		<Properties>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/HuoShield" Bip="Bip001 Spine"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Fire/FireImpactTiny" Bip="Bip001 Spine"/>
+		</EffectBind>
+	</Modifier> 
+		
+</List></ModifierDefs>

@@ -1,0 +1,34 @@
+<ThingDefs><List>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Luck1">
+		<ThingName>Linh dịch [hạ phẩm]</ThingName>
+		<Desc>Tăng cường chút ít tỷ lệ thành công khi cường hóa trang bị.</Desc>
+		<TexPath>Spr/Icon/Luck/1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item Lable="TreasureFabao">  
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>令,牌</FabaoSuffix>
+		</Item> 
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Luck2" Parent="Item_Forge_Luck1">
+		<ThingName>Linh dịch [trung phẩm]</ThingName>
+		<Desc>Tăng cường chút ít tỷ lệ thành công khi cường hóa trang bị.</Desc>
+		<TexPath>Spr/Icon/Luck/2.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Luck3" Parent="Item_Forge_Luck1">
+		<ThingName>Linh dịch [thượng phẩm]</ThingName>
+		<Desc>Tăng cường đáng kể tỷ lệ thành công khi cường hóa trang bị.</Desc>
+		<TexPath>Spr/Icon/Luck/3.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Luck4" Parent="Item_Forge_Luck1">
+		<ThingName>Linh dịch [cực phẩm]</ThingName>
+		<Desc>Tăng cường đáng kể tỷ lệ thành công khi cường hóa trang bị.</Desc>
+		<TexPath>Spr/Icon/Luck/4.png</TexPath>
+	</ThingDef>
+		
+</List></ThingDefs>

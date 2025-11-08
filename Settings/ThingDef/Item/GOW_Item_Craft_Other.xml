@@ -1,0 +1,16 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_BossCard">
+		<ThingName>[color=#FF1CAE]Bùa chú triệu hồi[/color]</ThingName>
+		<Desc>Một tấm bùa chú đã được huyết tế luyện hóa, có thể được sử dụng để triệu hồi Thượng cổ dị sĩ đại năng, Thượng cổ hung thú.</Desc>
+		<TexPath>Spr/Icon/Other/boss_2.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+</List></ThingDefs>

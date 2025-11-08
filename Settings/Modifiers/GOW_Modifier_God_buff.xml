@@ -1,0 +1,59 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="GOW_Modifier_GodBuff_Hang" Type="Normal">
+		<DisplayName>Hỗn Độn: Hằng</DisplayName>
+		<Desc>[size=10][color=#D06508]Mặc trang bị này đệ tử, chỉ cần phù hợp điều kiện, sẽ không đã chịu bất luận cái gì thương tổn[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Modifier_Lua_GodBuff_Hang</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="GOW_Modifier_GodBuff_Dao" Type="Normal">
+		<DisplayName>Hỗn Độn: Đạo</DisplayName>
+		<Desc>[size=10][color=#D06508]Ngộ đạo[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Modifier_Lua_GodBuff_Dao</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="GOW_Modifier_GodBuff_Bao" Type="Normal">
+		<DisplayName>Hỗn Độn: Bảo</DisplayName>
+		<Desc>[size=10][color=#D06508]Nội môn đệ tử trong chiến đấu có nhất định xác suất vĩnh cửu cướp đoạt địch nhân pháp bảo uy lực[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Modifier_Lua_GodBuff_Bao</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="GOW_Modifier_GodBuff_Thuat" Type="Normal">
+		<DisplayName>Hỗn Độn: Thuật</DisplayName>
+		<Desc>[size=10][color=#D06508]Nội môn đệ tử trong chiến đấu có nhất định xác suất vĩnh cửu cướp đoạt địch nhân pháp bảo linh lực hạn mức cao nhất hoặc kẻ địch bản thân linh lực hạn mức cao nhất[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Modifier_Lua_GodBuff_Thuat</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="GOW_Modifier_GodBuff_Linh" Type="Normal">
+		<DisplayName>Hỗn Độn: Linh</DisplayName>
+		<Desc>[size=10][color=#D06508]Nội môn đệ tử trong chiến đấu có nhất định xác suất vĩnh cửu cướp đoạt kẻ địch pháp bảo linh lực hoặc kẻ địch bản thân linh lực[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>GOW_Modifier_Lua_GodBuff_Linh</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	
+</List></ModifierDefs>

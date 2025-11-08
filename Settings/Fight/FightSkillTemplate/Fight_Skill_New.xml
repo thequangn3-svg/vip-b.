@@ -1,0 +1,342 @@
+<FightSkills><List>	
+
+	<Skill Name="Fight_Light">
+		<DisplayName>Cực quang xạ tuyến</DisplayName>
+		<Icon>Spr/Equip/Skill/Light.png</Icon>
+		<ClassName>_SpecialWeaponSkill</ClassName>
+		<Element>None</Element>
+		<Value>1</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>1</SingTime>
+		<CD>3</CD>
+		<Shape>Missile</Shape>
+		<!--<Radius>15</Radius>-->
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>89</MissileEffect>
+		<BombEffect>39</BombEffect>
+		<HitEffect>39</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>10</Speed>
+			<Shake>1</Shake>
+			<BombRadius>25</BombRadius>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Dark">
+		<DisplayName>Cực ám xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>_SpecialWeaponSkill</ClassName>
+		<Value>1</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>1</SingTime>
+		<CD>3</CD>
+		<Shape>Missile</Shape>
+		<!--<Radius>15</Radius>-->
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>14</MissileEffect>
+		<BombEffect>48</BombEffect>
+		<HitEffect>42</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>10</Speed>
+			<Shake>1</Shake>
+			<BombRadius>3</BombRadius>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Wind">
+		<DisplayName>Cực phong xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>_SpecialWeaponSkill</ClassName>
+		<Value>1</Value>
+		<LingCost>0</LingCost>
+		<SingAni>SDpugong4</SingAni><!--引导动画-->
+		<CastAni>SDpugong4</CastAni><!--施法动画-->
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>1</SingTime>
+		<CD>3</CD>
+		<Shape>Missile</Shape>
+		<!--<Radius>15</Radius>-->
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>29</MissileEffect>
+		<BombEffect>64</BombEffect>
+		<HitEffect>40</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>10</Speed>
+			<Shake>1</Shake>
+			<BombRadius>3</BombRadius>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Thunder">
+		<DisplayName>Cực lôi xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>_SpecialWeaponSkill</ClassName>
+		<Value>1</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>1</SingTime>
+		<CD>3</CD>
+		<Shape>Missile</Shape>
+		<!--<Radius>15</Radius>-->
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>11</MissileEffect><!-- 11 -->
+		<BombEffect>42</BombEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>10</Speed>
+			<Shake>2</Shake>
+			<BombRadius>3</BombRadius>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Water">
+		<DisplayName>Thủy hóa sinh mệnh</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>60</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>100000</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>300001</MissileEffect><!-- 11 -->
+		<BombEffect>48</BombEffect>
+		<HitEffect>200000</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+				<p1>5</p1>
+				<p2>0</p2>
+				<p3>5</p3>
+				<p4>0</p4>
+				<Speed>30</Speed>
+				<Shake>2</Shake>
+				<BombRadius>3</BombRadius>
+				<FlyCheck>1</FlyCheck>
+				<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Soul">
+		<DisplayName>Tử linh xạ tuyến</DisplayName>
+		<Icon>Spr/Equip/Skill/Soul.png</Icon>
+		<ClassName>_SpecialWeaponSkill</ClassName>
+		<Value>1</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>1</SingTime>
+		<CD>3</CD>
+		<Shape>Missile</Shape>
+		<!--<Radius>15</Radius>-->
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>23</MissileEffect><!-- 11 -->
+		<BombEffect>60</BombEffect>
+		<HitEffect>81</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>10</Speed>
+			<Shake>2</Shake>
+			<BombRadius>3</BombRadius>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+
+
+
+
+
+
+
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack">
+		<DisplayName>Pháp thuật đả kích</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Jin</Element>
+		<SingAni>Atk</SingAni>
+		<Value>1</Value>
+		<HitEffect>44</HitEffect>
+		<MissileEffect>2</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>16</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack_1">
+		<DisplayName>Vạn lôi thiên dẫn</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Jin</Element>
+		<Value>1</Value>
+		<HitEffect>56</HitEffect>
+		<MissileEffect>200007</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack_1</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>16</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>4</CheckRadius>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack_2">
+		<DisplayName>Vạn linh quy nguyên</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Mu</Element>
+		<Value>1</Value>
+		<HitEffect>48</HitEffect>
+		<MissileEffect>14</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack_2</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>5</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>4</CheckRadius>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack_3">
+		<DisplayName>Thủy linh chân pháp</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Shui</Element>
+		<Value>1</Value>
+		<HitEffect>27</HitEffect>
+		<MissileEffect>67</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack_3</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>2</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>5</CheckRadius>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack_4">
+		<DisplayName>Nhiên hồn chân pháp</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<Value>1</Value>
+		<HitEffect>39</HitEffect>
+		<MissileEffect>6</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack_4</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>4</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>1</CheckRadius>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="GOW_Skill_yaoshou_NormalAttack_5">
+		<DisplayName>Huyền khôn chính pháp</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Tu</Element>
+		<Value>1</Value>
+		<HitEffect>80</HitEffect>
+		<MissileEffect>4</MissileEffect>
+		<SelectType>Target</SelectType>
+		<Shape>Missile</Shape>
+		<ClassName>GOW_Lua_yaoshou_NormalAttack_5</ClassName>
+		<Radius>0</Radius>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>15</Speed>
+			<FlyCheck>1</FlyCheck>
+			<CheckRadius>3</CheckRadius>
+		</Missile>
+	</Skill>
+
+</List></FightSkills>

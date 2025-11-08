@@ -1,0 +1,19 @@
+﻿<Magics><List>
+
+	<Magic Name="Magic_DragItems" Type="Class">
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Rect</SelectMode>
+		<MaxArea>200</MaxArea>
+		<ClassName>Lua_Magic_DragItems</ClassName>
+		<TargetDesc>Lựa chọn một mảnh khu vực, đem trong khu vực phù hợp điều kiện vật phẩm toàn bộ tồn trữ đến kho hàng</TargetDesc>
+	</Magic>
+
+	<Magic Name="GOW_Magic_Resurrection" Type="Class">
+		<DisplayName>Đại phục sinh thuật</DisplayName>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>	
+		<SelectTarget>Npc</SelectTarget>	
+		<ClassName>GOW_Lua_Magic_Resurrection</ClassName>
+		<TargetDesc>Lựa chọn đối tượng cần thi pháp</TargetDesc>
+	</Magic>
+</List></Magics>

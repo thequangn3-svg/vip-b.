@@ -1,0 +1,93 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_BossCard">
+		<ThingName>[color=#FF1CAE]Giấy vẽ bùa[/color]</ThingName>
+		<Desc>Một mảnh giấy vẽ bùa nhìn khá thông thường, vậy mà Kỳ Bảo Các lại treo tại gian hàng cao cấp, hẳn là cũng có chỗ đặc biệt đi.</Desc>
+		<TexPath>Spr/Icon/Other/boss_1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+
+<!-- craft vk -->
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Weapon_1">
+		<ThingName>[color=#FF1CAE]Thế giới thần mộc[/color]</ThingName>
+		<Desc>Một mảnh đã được tinh luyện Thế giới thần mộc, một loại trân quý tài liệu không thể thiếu trong luyện chế thần khí của thượng cổ luyện khí đại sư.</Desc>
+		<TexPath>Spr/Icon/Group/1_1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Weapon_2" Parent="Item_Forge_Craft_Group_Weapon_1">
+		<ThingName>[color=#FF1CAE]Lam tinh tủy[/color]</ThingName>
+		<Desc>Một loại vô định hình, khi nhu mềm như thủy, khi lại trở nên sắc bén khi trầm trọng. Không thể truy xuất lai lịch, khả ngộ bất khả cầu. Không nghi ngờ đây là một tài liệu luyện khí cực phẩm để luyện chế thần khí.</Desc>
+		<TexPath>Spr/Icon/Group/1_2.png</TexPath>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Weapon_3" Parent="Item_Forge_Craft_Group_Weapon_1">
+		<ThingName>[color=#FF1CAE]Hoàng kim cốt[/color]</ThingName>
+		<Desc>Tại xương cốt chôn vùi hàng vạn năm cơ duyên ngũ hành phong thủy địa sinh ra biến dị kim hóa, cứng rắn dị thường. Tuy không phải thần liệu nhưng lại khả ngộ bất khả cầu.</Desc>
+		<TexPath>Spr/Icon/Group/1_3.png</TexPath>
+	</ThingDef>
+
+
+
+<!-- craft skin -->
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Skin_1">
+		<ThingName>[color=#FF1CAE]kim long lân[/color]</ThingName>
+		<Desc>Ngũ trảo kim long kim thân tróc ra vảy, là khâu vá quần áo cực phẩm tài liệu.</Desc>
+		<TexPath>Spr/Icon/Group/2_1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Skin_2" Parent="Item_Forge_Craft_Group_Skin_1">
+		<ThingName>[color=#FF1CAE]Chu điểu linh[/color]</ThingName>
+		<Desc>Linh tước chu điểu trên người linh vũ, là khâu vá quần áo cực phẩm tài liệu.</Desc>
+		<TexPath>Spr/Icon/Group/2_2.png</TexPath>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Skin_3" Parent="Item_Forge_Craft_Group_Skin_1">
+		<ThingName>[color=#FF1CAE]Huyền tước vũ[/color]</ThingName>
+		<Desc>Linh điểu huyền tước trên người linh vũ, là khâu vá quần áo cực phẩm tài liệu.</Desc>
+		<TexPath>Spr/Icon/Group/2_3.png</TexPath>
+	</ThingDef>
+
+
+
+<!-- craft card -->
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Card_1">
+		<ThingName>[color=#FF1CAE]Chân huyết[/color]</ThingName>
+		<Desc>Chính là gốc rễ của sinh mạng. Một người cũng chỉ có vài giọt chân huyết, tựu mất đi chỉ một giọt cũng sẽ làm sinh mệnh gấp rút, sinh khí yếu ớt, tiềm lực giảm sút, không thể cộng trừ mà tính toán. Tuy vậy trừ khi tự nguyện bức ra chân huyết, nếu cưỡng chế chân huyết sẽ sinh khí tan biến. Nhưng tu tiên giới thần thông vô số, làm chân huyết ngưng mà không tán vẫn là có thể.</Desc>
+		<TexPath>Spr/Icon/Group/3_1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Other">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Card_2" Parent="Item_Forge_Craft_Group_Card_1">
+		<ThingName>[color=#FF1CAE]Trinh nữ tâm[/color]</ThingName>
+		<Desc>Thiên địa huyền ảo, âm dương càng mơ hồ. Đối nam nhân nguyên âm trinh nữ chính là sánh ngang cực phẩm đan dược. Cũng vậy đối với tà tu hay ma tu trinh nữ tâm cũng có sức hấp dẫn cực to lớn.</Desc>
+		<TexPath>Spr/Icon/Group/3_2.png</TexPath>
+	</ThingDef>
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Group_Card_3" Parent="Item_Forge_Craft_Group_Skin_1">
+		<ThingName>[color=#FF1CAE]Hạt tử độc dịch[/color]</ThingName>
+		<Desc>Sinh trưởng tại một trong thập đại tuyệt địa Thiên lam sa mạc, với bẩm sinh độn thuật thần thông cùng với độc dịch được mệnh danh một trong thập đại kỳ độc, đồn đoán chính tại Hạt tử tạo nên này tuyệt địa.</Desc>
+		<TexPath>Spr/Icon/Group/3_3.png</TexPath>
+	</ThingDef>
+
+</List></ThingDefs>

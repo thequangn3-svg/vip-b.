@@ -1,0 +1,148 @@
+<ThingDefs><List>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_1">
+		<ThingName>Đào linh hoa</ThingName>
+		<Desc>Dược cốc linh đào ngắt lấy đóa hoa, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+		<TexPath>Spr/Icon/Drug/1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item Lable="Drug">  
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>果,珠,丸,球</FabaoSuffix>
+		</Item> 
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_2" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Liên linh hoa</ThingName>
+		<TexPath>Spr/Icon/Drug/2.png</TexPath>
+		<Desc>Lớn lên tựa một đóa hoa sen kỳ hoa, toàn thân lục quang. Ở dược cốc nuôi dưỡng mà thành, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_3" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Thiên huyền thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/3.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh thảo, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_4" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Tử huyền hoa</ThingName>
+		<TexPath>Spr/Icon/Drug/4.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh hoa, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_5" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Thiên lai thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/5.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh thảo, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_6" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Thiên nguyên tham</ThingName>
+		<TexPath>Spr/Icon/Drug/6.png</TexPath>
+		<Desc>Dược cốc nuôi dưỡng mấy chục năm linh tham, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_7" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Hách luyện thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/7.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh thảo, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_8" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Bích tang diệp</ThingName>
+		<TexPath>Spr/Icon/Drug/8.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh thảo, giống nhau bích tang cành lá, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_9" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Băng linh chi</ThingName>
+		<TexPath>Spr/Icon/Drug/9.png</TexPath>
+		<Desc>Dược cốc băng linh thụ ngắt lấy cành lá, có băng khí bao trùm, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_10" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Hỏa linh thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/10.png</TexPath>
+		<Desc>Dược cốc tại xích chiểu trạch nuôi dưỡng linh thảo, có hỏa khí phục chi, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_11" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Lôi linh căn</ThingName>
+		<TexPath>Spr/Icon/Drug/11.png</TexPath>
+		<Desc>Dược cốc tại Lôi Trì nuôi dưỡng một cây linh mộc, có lôi lực tôi thể, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_12" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Thiên ma diệp</ThingName>
+		<TexPath>Spr/Icon/Drug/12.png</TexPath>
+		<Desc>Dược cốc tại thiên ma linh thụ ngắt lấy phiến lá, toàn thân ánh huỳnh quang vờn quanh, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_13" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Xà ảnh diệp</ThingName>
+		<TexPath>Spr/Icon/Drug/13.png</TexPath>
+		<Desc>Dược cốc tại xà linh thụ ngắt lấy phiến lá, xà linh thụ truyền thuyết chính là phàm mộc chịu lây nhiễm thượng cổ linh thú Yêu Xà độc dịch mà thành, mỗi phiến cành lá đều có linh xà bóng dáng, thập phần kỳ diệu, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_14" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Tử vận hoa</ThingName>
+		<TexPath>Spr/Icon/Drug/14.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh hoa, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_15" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Tử kinh mân</ThingName>
+		<TexPath>Spr/Icon/Drug/15.png</TexPath>
+		<Desc>Tại trong dược cốc nuôi dưỡng thành linh hoa, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_16" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Phản chân thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/16.png</TexPath>
+		<Desc>Dược cốc tại xích chiểu trạch đào tạo linh thảo, thoạt nhìn lại không thể rời mắt, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_17" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Thiên khô chi</ThingName>
+		<TexPath>Spr/Icon/Drug/17.png</TexPath>
+		<Desc>Dược cốc linh thụ ngắt lấy linh cành, trải qua đại lượng thời gian bào chế mà thành, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_18" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Kim tinh thảo</ThingName>
+		<TexPath>Spr/Icon/Drug/18.png</TexPath>
+		<Desc>Dược cốc nuôi dưỡng một căn linh thảo, nghe nói chỉ có ở đại lượng kim linh khí địa vực mới có thể sinh trưởng, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_19" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Diễm nguyên hoa</ThingName>
+		<TexPath>Spr/Icon/Drug/19.png</TexPath>
+		<Desc>Dược cốc nuôi dư một loại linh hoa, thoạt nhìn thập phần mỹ diễm, tên cổ diễm nguyên hoa, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_20" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Ô sân liên</ThingName>
+		<TexPath>Spr/Icon/Drug/20.png</TexPath>
+		<Desc>Dược cốc trong hắc hồ nuôi dưỡng luyện hóa, có thập phần mãnh liệt thổ thuộc tính, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_21" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Huyền diễm diệp</ThingName>
+		<TexPath>Spr/Icon/Drug/21.png</TexPath>
+		<Desc>Dược cốc băng diễm linh thụ lá cây, mùa hè vì hỏa, mùa đông vì băng. Đây là tại mùa hè ngắt lấy linh diệp, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_22" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Huyền băng diệp</ThingName>
+		<TexPath>Spr/Icon/Drug/22.png</TexPath>
+		<Desc>Dược cốc băng diễm linh thụ lá cây, mùa hè vì hỏa, mùa đông vì băng. Đây là tại mùa đông ngắt lấy linh diệp, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Dan_Drug_23" Parent="Item_Forge_Dan_Drug_1">
+		<ThingName>Băng diễm quả</ThingName>
+		<TexPath>Spr/Icon/Drug/23.png</TexPath>
+		<Desc>Dược cốc băng diễm linh thụ kết linh quả, một gốc cây song sinh, băng hỏa phân hai, chính là luyện đan tuyệt hảo tài liệu.</Desc>
+	</ThingDef>
+		
+</List></ThingDefs>

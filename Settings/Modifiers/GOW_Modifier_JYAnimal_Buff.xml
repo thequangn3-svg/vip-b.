@@ -1,0 +1,42 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Modifier_Animal_Crazy" Type="Normal">
+		<DisplayName>Phát cuồng yêu thú</DisplayName>
+		<Desc>[size=10][color=#D06508].[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+		</SpecialFlags>
+		<LuaClassName>Lua_Modifier_Animal_Crazy</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Spells_CounterAttack" Type="Normal">
+		<DisplayName>Pháp thuật phản kích</DisplayName>
+		<Desc>[size=10][color=#D06508].[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>Lua_Modifier_Spells_CounterAttack</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Fabao_Prison" Type="Normal">
+		<DisplayName>Pháp bảo cấm chế</DisplayName>
+		<Desc>[size=10][color=#D06508].[/color][/size]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>Lua_Modifier_Fabao_Prison</LuaClassName>
+		<Properties>
+		</Properties>
+	</Modifier> 
+		
+</List></ModifierDefs>

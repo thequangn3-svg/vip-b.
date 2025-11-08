@@ -1,0 +1,270 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_1" Parent="ClothesBase">
+		<ThingName>Long lân pháp y</ThingName>
+		<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+		<MaxStack>1</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>Lấy long lân bện pháp y, ăn mặc nhưng đề cao hộ thể kỹ năng cấp bậc.</Desc>
+		<Item Lable="Clothes">	
+			<NotRandom>1</NotRandom>	
+			<Equip>
+				<NeedSex>Male</NeedSex>
+				<ModelID>6</ModelID>
+				<TemperatureMaxAdd>100</TemperatureMaxAdd>
+				<TemperatureMinAdd>-50</TemperatureMinAdd>
+				<ToolModifier>Modifier_Item_SP_Clothes1</ToolModifier>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_2" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Âm hoàn pháp y</ThingName>
+		<Desc>Ngưng tụ thuần âm chi lực pháp y, ăn mặc nhưng đề cao thuật pháp kỹ năng cấp bậc.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>7</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes2</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_3" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Tẫn diệt pháp y</ThingName>
+		<Desc>Ngưng tụ thuần dương chi lực pháp y, ăn mặc nhưng đề cao ngự khí kỹ năng cấp bậc.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>8</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes3</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_4" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Tế thiên pháp y</ThingName>
+		<Desc>Có thể che đậy thiên cơ pháp y, ăn mặc có thể rơi chậm lại đạo hạnh.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>9</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes4</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_5" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Dương hoa vũ y</ThingName>
+		<Desc>Phụ có tích ma lực pháp y, ăn mặc có thể loại bỏ tâm ma, đề cao tâm cảnh.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>10</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes5</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_6" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Nhật viêm kim bào</ThingName>
+		<Desc>Ngưng tụ thuần dương chi lực pháp y, ăn mặc nhưng đề cao ngự khí kỹ năng cấp bậc.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>6</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes6</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_7" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Hỏa hoán y</ThingName>
+		<Desc>Lấy dị thú hỏa quang thử da lông khâu vá pháp y, ăn mặc nhưng đề cao hộ thể kỹ năng cấp bậc, cũng hữu hiệu rơi chậm lại hỏa thuộc tính thương tổn.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>7</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes7</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_8" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Huyền hải lưu tiên bào</ThingName>
+		<Desc>Có thể che đậy thiên cơ pháp y, ăn mặc có thể rơi chậm lại đạo hạnh.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>8</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes8</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_9" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>U huyền pháp y</ThingName>
+		<Desc>Ngưng tụ thuần âm chi lực pháp y, ăn mặc nhưng đề cao thuật pháp kỹ năng cấp bậc.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>9</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes9</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Clothes_10" Parent="Item_Forge_Craft_Clothes_1">
+		<ThingName>Thanh hạc vân thường</ThingName>
+		<Desc>Phụ thần ma lực pháp y, ăn mặc có thể loại bỏ tâm ma, đề cao tâm cảnh.</Desc>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>10</ModelID>
+				<ToolModifier>Modifier_Item_SP_Clothes10</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_1" Parent="TrousersBase">
+		<ThingName>Long lân hạ thường</ThingName>
+		<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+		<MaxStack>1</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>Lấy long lân bện pháp y, ăn mặc nhưng đề cao hộ thể kỹ năng cấp bậc, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>		
+			<Equip>
+				<NeedSex>Male</NeedSex>
+				<ModelID>6</ModelID>
+				<TemperatureMaxAdd>100</TemperatureMaxAdd>
+				<TemperatureMinAdd>-50</TemperatureMinAdd>
+				<ToolModifier>Modifier_Item_SP_Trousers1</ToolModifier>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_2" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Âm hoàn hạ thường</ThingName>
+		<Desc>Ngưng tụ thuần âm chi lực pháp y, ăn mặc nhưng đề cao thuật pháp kỹ năng cấp bậc, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>7</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers2</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_3" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Tẫn diệt hạ thường</ThingName>
+		<Desc>Ngưng tụ thuần dương chi lực pháp y, ăn mặc nhưng đề cao ngự khí kỹ năng cấp bậc, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>8</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers3</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_4" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Tế thiên hạ thường</ThingName>
+		<Desc>Có thể che đậy thiên cơ pháp y, ăn mặc có thể rơi chậm lại đạo hạnh, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>9</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers4</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_5" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Dương hoa hạ thường</ThingName>
+		<Desc>Phụ thần ma lực pháp y, ăn mặc có thể loại bỏ tâm ma, đề cao tâm cảnh, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>10</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers5</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_6" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Nhật viêm hạ thường</ThingName>
+		<Desc>Ngưng tụ thuần dương chi lực pháp y, ăn mặc nhưng đề cao ngự khí kỹ năng cấp bậc, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>6</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers6</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_7" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Hỏa hoán hạ thường</ThingName>
+		<Desc>Lấy dị thú hỏa quang thử da lông khâu vá pháp y, ăn mặc nhưng đề cao hộ thể kỹ năng cấp bậc, cũng hữu hiệu rơi chậm lại hỏa thuộc tính thương tổn, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>7</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers7</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_8" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Huyền hải lưu tiên váy</ThingName>
+		<Desc>Có thể che đậy thiên cơ pháp y, ăn mặc có thể rơi chậm lại đạo hạnh, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>8</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers8</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_9" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>U huyền hạ thường</ThingName>
+		<Desc>Ngưng tụ thuần âm chi lực pháp y, ăn mặc nhưng đề cao thuật pháp kỹ năng cấp bậc, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>9</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers9</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Trousers_10" Parent="Item_Forge_Craft_Trousers_1">
+		<ThingName>Thanh hạc hạ thường</ThingName>
+		<Desc>Phụ thần ma lực pháp y, ăn mặc có thể loại bỏ tâm ma, đề cao tâm cảnh, cũng có thể làm cho người ngự phong mà đi, thập phần huyền diệu.</Desc>
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>10</ModelID>
+				<ToolModifier>Modifier_Item_SP_Trousers10</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+</List></ThingDefs>

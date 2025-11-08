@@ -1,0 +1,203 @@
+<ThingDefs><List>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Uy lực thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, khả gia cố độ bền, tăng cường độ cứng cỏi, từ đó tăng phúc uy lực của pháp bảo.</Desc>
+		<TexPath>Spr/Icon/Stone/1_1.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item Lable="TreasureFabao">  
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>令,牌</FabaoSuffix>
+		</Item> 
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_2" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hồi linh thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, khả gia tăng tốc độ hồi phục linh khí của pháp bảo.</Desc>
+		<TexPath>Spr/Icon/Stone/1_2.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_3" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Linh lực thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, khả gia cố nới rộng giới hạn sức chứa linh khí của pháp bảo.</Desc>
+		<TexPath>Spr/Icon/Stone/1_3.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_4" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Phi hành thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, khả gia tăng tốc độ phi hành.</Desc>
+		<TexPath>Spr/Icon/Stone/1_4.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_5" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Linh động thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, sau khi gia cố, pháp bảo khả gia tăng độ linh động phiêu dật.</Desc>
+		<TexPath>Spr/Icon/Stone/1_5.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_6" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Áp lực thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, bẩm sinh uy áp khí thế. Gia cố vào pháp bảo khả gia tăng uy áp, đẩy lui mục tiêu.</Desc>
+		<TexPath>Spr/Icon/Stone/1_6.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_7" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Kiên cường thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, bẩm sinh tỏa ra một tầng năng lượng bao bọc, giúp pháp bảo ổn định hơn trước khí thế của mục tiêu.</Desc>
+		<TexPath>Spr/Icon/Stone/1_7.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_8" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Không gian thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, bằng bản thân không gian pháp tắc tài liệu, giúp phóng đại bản thể pháp bảo.</Desc>
+		<TexPath>Spr/Icon/Stone/1_8.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_9" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Bụi tiên thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, luôn phân giải lại tụ hợp không ngừng. Sau khi gia cố vào pháp bảo, bằng kỳ lạ đặc điểm giúp tăng độ mỹ lệ cho pháp bảo khi bay.</Desc>
+		<TexPath>Spr/Icon/Stone/1_9.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_10" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Khải linh thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, trân quý tài liệu. Luyện hóa vào pháp bảo, khả gia tăng linh trí cho khí linh pháp bảo, giúp pháp bảo chiến đấu hiệu quả hơn, tốc độ tấn công nhanh hơn.</Desc>
+		<TexPath>Spr/Icon/Stone/1_10.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_11" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Lôi linh thạch</ThingName>
+		<Desc>Đá cường hóa pháp bảo, hàm chứa nồng đậm lôi linh lực. Luyện hóa vào pháp bảo, thành công rèn luyện pháp bảo tương đương một lần thiên kiếp tẩy luyện.</Desc>
+		<TexPath>Spr/Icon/Stone/1_11.png</TexPath>
+	</ThingDef>
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_BiBao_1" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Bí bảo thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/3_1.png</TexPath>
+		<Desc>Ngẫu nhiên gia tăng một loại thuộc tính cho bí bảo (tân tấn pháp bảo thành bí bảo).</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_BiBao_2" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Bí bảo thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/3_2.png</TexPath>
+		<Desc>Bay lượn vờn quanh chủ sở hữu, không tấn công mà chuyên chú phòng ngự.</Desc>
+	</ThingDef>
+
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_ThanThach_1" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hỗn Độn Long Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/5_1.png</TexPath>
+		<Desc>Thiên địa sơ khai thai nghén Hỗn độn thần thạch. Thành công luyện hóa vào pháp bảo, tu tiên giả sở hữu trong khi chiến đấu có khả năng vĩnh cửu cướp đoạt kẻ địch pháp bảo uy lực.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_ThanThach_2" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hỗn Độn Long Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/5_2.png</TexPath>
+		<Desc>Thiên địa sơ khai thai nghén Hỗn độn thần thạch. Thành công luyện hóa vào pháp bảo, tu tiên giả sở hữu trong khi chiến đấu có khả năng vĩnh cửu cướp đoạt kẻ địch pháp bảo linh lực hạn mức cao nhất hoặc kẻ địch bản thân linh lực hạn mức cao nhất.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhapBao_ThanThach_3" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hỗn Độn Long Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/5_3.png</TexPath>
+		<Desc>Thiên địa sơ khai thai nghén Hỗn độn thần thạch. Thành công luyện hóa vào pháp bảo, tu tiên giả sở hữu trong khi chiến đấu có khả năng vĩnh cửu cướp đoạt kẻ địch pháp bảo linh lực hoặc kẻ địch bản thân linh lực.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_ThanThach_4" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hỗn Độn Long Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/5_4.png</TexPath>
+		<Desc>Thiên địa sơ khai thai nghén Hỗn độn thần thạch. Thành công luyện hóa vào trang bị, người sở hữu có thể được thiên địa bảo vệ, không thể bị tấn công. Nếu người sở hữu là tu tiên giả sẽ cần tiêu hao linh lực để duy trì, càng nhiều khi ở trạng thái chiến đấu.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_ThanThach_5" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hỗn Độn Long Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/5_5.png</TexPath>
+		<Desc>Thiên địa sơ khai thai nghén Hỗn độn thần thạch. Thành công luyện hóa vào trang bị, người sở hữu có thể trở nên thân cận hơn với đại đạo, tùy thời đều có khả năng tiến vào trạng thái ngộ đạo. Nếu người sở hữu là tu tiên giả sau khi tiến vào trạng thái ngộ đạo sẽ cần tiêu hao đại lượng linh lực để duy trì trạng thái.</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_ThanThach_6" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Hàn Diễm Thạch</ThingName>
+		<TexPath>Spr/Icon/Stone/6_1.png</TexPath>
+		<Desc>Thai nghén tại tận cùng của Âm Ma Vực tuyệt địa, bẩm sinh kỳ dị năng lực. Luyện hóa vào trang bị, có thể ngẫu nhiên tăng thêm một thuộc tính.</Desc>
+	</ThingDef>
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhamGiai" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Phẩm giai thạch</ThingName>
+		<Desc>Đá cường hóa, trân quý tài liệu. Thành công luyện hóa khả gia tăng phẩm giai cho trang bị.</Desc>
+		<TexPath>Spr/Icon/Stone/2_1.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_MyQuan" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Mỹ quan thạch</ThingName>
+		<Desc>Đá cường hóa, trân quý tài liệu. Thành công luyện hóa khả gia tăng mỹ quan cho trang bị.</Desc>
+		<TexPath>Spr/Icon/Stone/2_2.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_PhamChat" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Phẩm chất thạch</ThingName>
+		<Desc>Đá cường hóa, trân quý tài liệu. Thành công luyện hóa khả gia tăng phẩm chất cho trang bị.</Desc>
+		<TexPath>Spr/Icon/Stone/2_3.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_TranVat" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Thông linh thạch</ThingName>
+		<Desc>Đá cường hóa, trân quý tài liệu. Thành công luyện hóa khả thông linh trang bị, trở thành ngũ hành trấn vật.</Desc>
+		<TexPath>Spr/Icon/Stone/2_4.png</TexPath>
+	</ThingDef>
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Kim" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Kim] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Kim hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_1.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Moc" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Mộc] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Mộc hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_2.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Tho" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Thổ] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Thổ hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_3.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Thuy" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Thủy] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Thủy hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_4.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Hoa" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Hỏa] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Hỏa hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_5.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_Vo" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Vô] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Vô hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_6.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Stone_NguHanh_HonDon" Parent="Item_Forge_Stone_PhapBao_1">
+		<ThingName>Ngũ hành thạch</ThingName>
+		<Desc>[Hỗn Độn] ngũ hành thạch. Thành công luyện hóa khả chuyển đổi ngũ hành trang bị thành Hỗn Độn hệ.</Desc>
+		<TexPath>Spr/Icon/Stone/4_7.png</TexPath>
+	</ThingDef>
+		
+</List></ThingDefs>

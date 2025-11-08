@@ -1,0 +1,598 @@
+<RaceDefs><List>
+	
+<RaceDef Name="JYBase">
+	<NameGeneratorMaleSuffix>JYAnimal/Suffix_All.txt</NameGeneratorMaleSuffix>
+	<NameGeneratorFemaleSuffix>JYAnimal/Suffix_All.txt</NameGeneratorFemaleSuffix>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYRabbit" Parent="JYBase">
+	<DisplayName>妖兔</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖兔</Desc>
+	<Mod>Mod/Npc/JYRabbit/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Rabbit.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYRabbit_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>12</GenerateMaxAge>
+	<AdultAge>3</AdultAge>
+	<FreeLength>2.7</FreeLength>
+	<FreeAni>
+		<li>Free</li>
+		<li>Free2</li>
+	</FreeAni>
+	<WarningRange>0</WarningRange>
+	<StrikeBack>0.2</StrikeBack>
+	<WinterHide>0</WinterHide>
+	<RebornRace>Rabbit</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYtuzi01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>4,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="12"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>4,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="12"	>2,1,1,1,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed_Slow"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYChicken"  Parent="JYBase">
+	<DisplayName>妖鸡</DisplayName>            
+	<Desc>未觉醒灵智而获得力量的动物：妖鸡</Desc>                                 
+	<Mod>Mod/Npc/JYChicken/Base</Mod>                                           
+	<Revive>0</Revive>                                                        
+	<NameGeneratorPrefix>JYAnimal/Prefix_Chicken.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>                                               
+	<MaleName>公</MaleName>                                                   
+	<FemaleName>母</FemaleName>                                               
+	<NormalAttack>Chicken_NormalAttack</NormalAttack>                         
+	<Body>QuadrupedBody</Body>                                                
+	<HasGenders>1</HasGenders>                                                
+	<HasEquip>0</HasEquip>                                                    
+	<GenerateMinAge>0.5</GenerateMinAge>                                      
+	<GenerateMaxAge>12</GenerateMaxAge>                                       
+	<AdultAge>3</AdultAge>                                                    
+	<FreeAnis>
+		<li Name="Free" Length="3.3"/>
+		<li Name="Free2" Length="3.2"/>
+	</FreeAnis>                                       
+	<WarningRange>0</WarningRange>                                            
+	<StrikeBack>0.2</StrikeBack>                                              
+	<WinterHide>0</WinterHide>                                                
+	<RebornRace>Chicken</RebornRace>    
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>   
+	<TexPath>tex://res/Sprs/tujian/TJ_JYji01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>4,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="12"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>4,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="12"	>2,1,1,1,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYWolf" Parent="JYBase">
+	<DisplayName>妖狼</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖狼</Desc>
+	<Mod>Mod/Npc/JYWolf/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Wolf.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYWolf_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="1.8"/>
+		<li Name="Free2" Length="2.0"/>
+	</FreeAnis> 
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>12</GenerateMaxAge>
+	<AdultAge>5</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<RebornRace>Wolf</RebornRace>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,0],
+		[1,3,1],
+		[0,1,0],
+		</Data>
+	</Collider>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYlang01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>5,3,1,3,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="12"	>4,2,1,4,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>5,3,1,3,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="12"	>4,2,1,4,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYSnake" Parent="JYBase">
+	<DisplayName>妖蛇</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖蛇</Desc>
+	<Mod>Mod/Npc/JYSnake/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Snake.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName>雄</MaleName>
+	<FemaleName>雌</FemaleName>
+	<NormalAttack>JYSnake_NormalAttack</NormalAttack>
+	<Body>SnakeBody</Body>
+	<HasGenders>1</HasGenders>
+	<FreeLength>2</FreeLength>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>45</GenerateMaxAge>
+	<AdultAge>40</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<WinterHide>0</WinterHide>
+	<RebornRace>Snake</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYshe01</TexPath>
+	
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,0,1,0,0],
+		[0,1,1,1,0],
+		[1,1,3,1,1],
+		[0,1,1,1,0],
+		[0,0,1,0,0],
+		</Data>
+	</Collider>
+	<ForbidFly>1</ForbidFly>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,4,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>3,4,1,2,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="30"	>4,4,1,3,3</li> 
+		<li Sex="Male" 	 AgeMin="31" 	AgeMax="50"	>6,4,1,5,4</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,4,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>3,4,1,2,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="30"	>4,4,1,3,3</li> 
+		<li Sex="Female" 	 AgeMin="31" 	AgeMax="50"	>6,4,1,5,4</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="PoikilothermMaxAge_50"/>
+		<li Name="RaceMoveSpeed" Value="PoikilothermMoveSpeed_Snake"/>
+		<li Name="RaceMaxHp" Value="PoikilothermMaxHp"/>
+		<li Name="RaceComfyTMin" Value="PoikilothermComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="PoikilothermComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="PoikilothermToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="PoikilothermToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="PoikilothermVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="PoikilothermBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="PoikilothermRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYBoar" Parent="JYBase">
+	<DisplayName>妖猪</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖猪</Desc>
+	<Mod>Mod/Npc/JYBoar/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Boar.txt</NameGeneratorPrefix>
+	<Revive>0</Revive>
+	<RaceType>Animal</RaceType>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYBoar_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeLength>2.667</FreeLength>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>12</GenerateMaxAge>
+	<AdultAge>6</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<RebornRace>Boar</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYyezhu01</TexPath>
+	
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,0],
+		[1,3,1],
+		[0,1,0],
+		</Data>
+	</Collider>
+	<ForbidFly>1</ForbidFly>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="15"	>4,6,1,3,2</li> 
+		<li Sex="Male" 	 AgeMin="16" 	AgeMax="20"	>3,4,1,2,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,2,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="15"	>4,6,1,3,2</li> 
+		<li Sex="Female" 	 AgeMin="16" 	AgeMax="20"	>3,4,1,2,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_24"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYBear" Parent="JYBase">
+	<DisplayName>妖熊</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖熊</Desc>
+	<Mod>Mod/Npc/JYBear/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Bear.txt</NameGeneratorPrefix>
+	<Revive>0</Revive>
+	<RaceType>Animal</RaceType>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYBear_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="5.66"/>
+		<li Name="Free2" Length="2.333"/>
+		<li Name="Free3" Length="2.833"/>
+	</FreeAnis> 
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>3</GenerateMinAge>
+	<GenerateMaxAge>35</GenerateMaxAge>
+	<AdultAge>5</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<RebornRace>Bear</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYxiong01</TexPath>
+	
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,0],
+		[1,3,1],
+		[0,1,0],
+		</Data>
+	</Collider>
+	<ForbidFly>1</ForbidFly>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="5" 	AgeMax="20"	>7,9,1,3,2</li> 
+		<li Sex="Male" 	 AgeMin="21" 	AgeMax="42"	>6,7,1,4,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="5" 	AgeMax="20"	>7,9,1,3,2</li> 
+		<li Sex="Female" 	 AgeMin="21" 	AgeMax="42"	>6,7,1,4,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_45"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYFrog" Parent="JYBase">
+	<DisplayName>妖蛙</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖蛙</Desc>
+	<Mod>Mod/Npc/JYFrog/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Frog.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName>雄</MaleName>
+	<FemaleName>雌</FemaleName>
+	<NormalAttack>JYFrog_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="2.83"/>
+		<li Name="Free2" Length="1.333"/>
+	</FreeAnis> 
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>1</GenerateMinAge>
+	<GenerateMaxAge>14</GenerateMaxAge>
+	<AdultAge>3</AdultAge>
+	<StrikeBack>0.5</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<RebornRace>Frog</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYwa01</TexPath>	
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="3"	>1,1,1,1,1</li> 
+		<li Sex="Male" 	 AgeMin="4" 	AgeMax="9"	>1,1,1,1,1</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="15"	>1,1,1,1,1</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="3"	>1,1,1,1,1</li> 
+		<li Sex="Female" 	 AgeMin="4" 	AgeMax="9"	>1,1,1,1,1</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="15"	>1,1,1,1,1</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYTurtle" Parent="JYBase">
+	<DisplayName>妖龟</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖龟</Desc>
+	<Mod>Mod/Npc/JYTurtle/Base</Mod>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Turtle.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName>雄</MaleName>
+	<FemaleName>雌</FemaleName>
+	<NormalAttack>JYTurtle_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeLength>3.333</FreeLength>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>3</GenerateMinAge>
+	<GenerateMaxAge>200</GenerateMaxAge>
+	<AdultAge>10</AdultAge>
+	<StrikeBack>0.3</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<RebornRace>Turtle</RebornRace>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,0,1,0,0],
+		[0,1,1,1,0],
+		[1,1,3,1,1],
+		[0,1,1,1,0],
+		[0,0,1,0,0],
+		</Data>
+	</Collider>
+	<ForbidFly>1</ForbidFly>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYgui01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="10"	>2,2,1,2,6</li> 
+		<li Sex="Male" 	 AgeMin="11" 	AgeMax="80"	>2,4,1,3,6</li> 
+		<li Sex="Male" 	 AgeMin="81" 	AgeMax="200"	>2,3,1,7,6</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="10"	>2,2,1,2,6</li> 
+		<li Sex="Female" 	 AgeMin="11" 	AgeMax="80"	>2,4,1,3,6</li> 
+		<li Sex="Female" 	 AgeMin="81" 	AgeMax="200"	>2,3,1,7,6</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_200"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYCat" Parent="JYBase">
+	<DisplayName>妖猫</DisplayName>               
+	<Desc>未觉醒灵智而获得力量的动物：妖猫</Desc>                                     	
+	<Mod>Mod/Npc/JYCat/Base</Mod>                                                      	
+	<Revive>0</Revive>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Cat.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>                                                       	
+	<MaleName>公</MaleName>                                                          	
+	<FemaleName>母</FemaleName>                                                      	
+	<NormalAttack>JYCat_NormalAttack</NormalAttack>                                     	
+	<Body>QuadrupedBody</Body>                                                        	
+	<FreeAnis>
+		<li Name="Free" Length="1.733"/>
+		<li Name="Free2" Length="9.833"/>
+		<li Name="Free3" Length="4.867"/>
+	</FreeAnis>                                                  	
+	<HasGenders>1</HasGenders>                                                   
+	<HasEquip>0</HasEquip>                                                            	
+	<GenerateMinAge>0.5</GenerateMinAge>                                              	
+	<GenerateMaxAge>16</GenerateMaxAge>                                               	
+	<AdultAge>2</AdultAge>                                                            	
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>1</WarningRange>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYmao01</TexPath>
+	<RebornRace>Cat</RebornRace>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,1,8,1,4</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="8"	>4,3,6,5,4</li> 
+		<li Sex="Male" 	 AgeMin="9" 	AgeMax="20"	>3,2,4,6,4</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,1,8,1,4</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="8"	>4,3,6,5,4</li> 
+		<li Sex="Female" 	 AgeMin="9" 	AgeMax="20"	>3,2,4,6,4</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYCattle" Parent="JYBase">
+	<DisplayName>妖牛</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖牛</Desc>
+	<Mod>Mod/Npc/JYCattle/Base</Mod>
+	<Revive>0</Revive>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Cattle.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYCattle_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="4.4"/>
+		<li Name="Free2" Length="6.333"/>
+	</FreeAnis> 
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>35</GenerateMaxAge>
+	<AdultAge>5</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>1</WarningRange>
+	<RebornRace>Cattle</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYniu01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="4"	>1,4,1,1,1</li> 
+		<li Sex="Male" 	 AgeMin="5" 	AgeMax="25"	>4,7,1,3,1</li> 
+		<li Sex="Male" 	 AgeMin="25" 	AgeMax="35"	>3,6,1,3,1</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="4"	>1,4,1,1,1</li> 
+		<li Sex="Female" 	 AgeMin="5" 	AgeMax="25"	>4,7,1,3,1</li> 
+		<li Sex="Female" 	 AgeMin="25" 	AgeMax="35"	>3,6,1,3,1</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_45"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="Race_MiniBoss_JYTiger" Parent="JYBase">
+	<DisplayName>妖虎</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖虎</Desc>
+	<Mod>Mod/Npc/JYTiger/Base</Mod>
+	<Revive>0</Revive>
+	<NameGeneratorPrefix>JYAnimal/Prefix_Tiger.txt</NameGeneratorPrefix>
+	<RaceType>Animal</RaceType>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>JYTiger_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="4.467"/>
+		<li Name="Free2" Length="2.833"/>
+	</FreeAnis> 
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>25</GenerateMaxAge>
+	<AdultAge>3</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>6</WarningRange>
+	<RebornRace>Tiger</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYlaohu01</TexPath>
+	<EliteDrops>
+	</EliteDrops>	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="3"	>2,1,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="4" 	AgeMax="18"	>6,6,1,4,2</li> 
+		<li Sex="Male" 	 AgeMin="19" 	AgeMax="25"	>5,5,1,3,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="3"	>2,1,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="4" 	AgeMax="18"	>6,6,1,4,2</li> 
+		<li Sex="Female" 	 AgeMin="19" 	AgeMax="25"	>5,5,1,3,2</li> 
+	</BaseFive>
+	
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_24"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+</List></RaceDefs>

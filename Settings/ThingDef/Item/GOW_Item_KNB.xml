@@ -1,0 +1,58 @@
+<ThingDefs><List>	
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【0.1】</ThingName>
+		<TexPath>Spr/Icon/Other/KNB.png</TexPath> 
+		<Desc>Kim nguyên bảo khởi nguồn hình thái. Tại đạt được, ở thời gian nhất định hội tự động chuyển hóa thành Kim nguyên bảo.</Desc>
+		<MaxStack>9999</MaxStack>
+		<Rate>12</Rate>
+		<Beauty>36</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<ClassName>Lua_Items_KNB</ClassName>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<MaxHitPoints>3000</MaxHitPoints>
+		<Item Lable="TreasureFabao">  
+			<NotRandom>1</NotRandom>
+			<NotFengshuiItem>1</NotFengshuiItem>
+		</Item> 
+		<Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+				
+			<Attenuation>0.03</Attenuation>
+			<Absorption>0.4</Absorption>
+			<Accommodate>3</Accommodate>
+		</Ling>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_2" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【0.5】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_3" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【1】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_4" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【5】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_5" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【10】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_6" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【20】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_7" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【50】</ThingName>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="GOW_Item_KNB_8" Parent="GOW_Item_KNB_1">
+		<ThingName>Kim Nguyên Bảo 【100】</ThingName>
+	</ThingDef>	
+	
+</List></ThingDefs>

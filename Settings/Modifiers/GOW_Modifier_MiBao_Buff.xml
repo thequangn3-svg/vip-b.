@@ -1,0 +1,91 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="GOW_Modifier_Mibao_HoThe" Type="Normal">
+		<DisplayName>Hộ thể</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+	
+	<Modifier Name="GOW_Modifier_Mibao_NguKhi" Type="Normal">
+		<DisplayName>Ngự khí</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_ThuatPhap" Type="Normal">
+		<DisplayName>Thuật pháp</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="FightSkill" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_ChienDau" Type="Normal">
+		<DisplayName>Chiến đấu</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fight" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_LuyenKhi" Type="Normal">
+		<DisplayName>Luyện khí</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Manual" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_LuyenDan" Type="Normal">
+		<DisplayName>Luyện đan</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Medicine" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_KhiCam" Type="Normal">
+		<DisplayName>Khí cảm</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Qi" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="GOW_Modifier_Mibao_TranPhap" Type="Normal">
+		<DisplayName>Trận pháp</DisplayName>	
+		<MaxStack>9999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Zhen" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+</List></ModifierDefs>

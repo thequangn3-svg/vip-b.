@@ -1,0 +1,135 @@
+ <ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Light" Parent="WeaponBase">
+		<ThingName>[size=12][color=#FF1CAE]Pháp Trượng 【Quang】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#FF1CAE]Thượng giới di lưu pháp trượng, có thể liên tục phóng thích năng lượng cao thuộc tính 【Quang】[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix> 
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>		
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Light</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Light/Light.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Dark" Parent="WeaponBase">
+		<ThingName>[size=12][color=#7F00FF]Pháp Trượng 【Ám】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Dark.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#7F00FF]Thượng giới di lưu pháp trượng, có thể liên tục phóng thích năng lượng cao thuộc tính 【Ám】[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Dark</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Dark/Dark.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Wind" Parent="WeaponBase">
+		<ThingName>[size=12][color=#00FF00]Pháp Trượng 【Phong】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Wind.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#00FF00]Thượng giới di lưu pháp trượng, có thể liên tục phóng thích năng lượng cao thuộc tính 【Phong】[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Wind</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Wind/Wind.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Thunder" Parent="WeaponBase">
+		<ThingName>[size=12][color=#FFFF00]Pháp Trượng 【Lôi】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Thunder.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#FFFF00]Thượng giới di lưu pháp trượng, có thể liên tục phóng thích năng lượng cao thuộc tính 【Lôi】[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Thunder</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Thunder/Thunder.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Water" Parent="WeaponBase">
+		<ThingName>[size=12][color=#4D4DFF]Pháp Trượng 【Thủy】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Water.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#4D4DFF]Thượng giới di lưu pháp trượng, chuyển hóa 【Thủy】 năng lượng thành sinh mệnh trị liệu đồng đội trong khi chiến đấu[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Water</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Water/Water.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Craft_Weapon_Soul" Parent="WeaponBase">
+		<ThingName>[size=12][color=#FF3300]Pháp Trượng 【Tử】[/color][/size]</ThingName>
+		<TexPath>Spr/Equip/WeaponSpecial/Soul.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<TexScale>0.25</TexScale>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Desc>[size=12][color=#FF3300]Thượng giới di lưu pháp trượng, có thể liên tục phóng thích tử linh xạ tuyến[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<AttackRange>3</AttackRange>
+				<AttackSkill>Fight_Soul</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponSpecial/Soul/Soul.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+</List></ThingDefs>

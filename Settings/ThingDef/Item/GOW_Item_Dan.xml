@@ -1,0 +1,190 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_Base1" Parent="DanBase">
+		<ThingName>.</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>.</Desc>
+		<Rate>9</Rate>
+		<Beauty>15</Beauty>
+		<MaxStack>9999</MaxStack>
+		<ElementKind>None</ElementKind>
+		<HideInOtherWorld>1</HideInOtherWorld>	
+		<Item Lable="Dan">
+			<NotRandom>1</NotRandom>
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+		</Item>
+		<Element>
+			<Kind>None</Kind>  
+		</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_1" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Tham huyết đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày ngũ duy toàn bộ tăng 10 thành.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_1</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_2" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Dưỡng mệnh đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng sức khỏe khôi phục.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_2</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_3" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Thanh khí đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tâm tình, tâm cảnh.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_3</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_4" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Cực khí đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ hạ thấp tâm tình, tâm cảnh.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_4</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_5" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Trí tuệ đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tốc độ tiếp thu học tập.</Desc>	
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_5</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_6" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngộ tính đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng năng lực lĩnh ngộ ngộ tính.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_6</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_7" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Cảm ứng đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng năng lực cảm ứng, thăm dò.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_7</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_8" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Luyện bảo đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày cực độ gia tăng tốc độ luyện bảo.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_8</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_9" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngũ hành đan[Kim]</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Kim</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_9</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_10" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngũ hành đan[Mộc]</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Mộc</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_10</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_11" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngũ hành đan[Thủy]</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Thủy</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_11</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_12" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngũ hành đan[Hỏa]</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Hỏa</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_12</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_13" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Ngũ hành đan[Thổ]</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thương tổn từ ngũ hành Thổ</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_13</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_14" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Linh lực đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu linh lực tiêu hao thi triển thần thông</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_14</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GOW_Item_Forge_Dan_15" Parent="GOW_Item_Forge_Dan_Base1">
+		<ThingName>Hồi chiêu đan</ThingName>
+		<TexPath>Spr/Icon/Dan/1.png</TexPath>
+		<Desc>Nội trong 3 ngày đại lượng giảm thiểu thi triển thần thông thời gian hồi chiêu.</Desc>
+		<Item Lable="Dan">
+			<Elixir>
+				<Modifier>GOW_Modifier_Item_Forge_Dan_15</Modifier>
+			</Elixir>
+		</Item>
+	</ThingDef>
+	
+</List></ThingDefs>

@@ -1,0 +1,41 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Light">
+		<ThingName>[color=#FF1CAE][Bản vẽ] Pháp trượng[/color]</ThingName>
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - quang[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh năng lực phóng thích ra dải năng lượng cao thuộc tính Quang.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Weapon">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Dark" Parent="Item_Forge_Mold_Weapon_Light">
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - Ám[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh năng lực phóng thích ra dải năng lượng cao thuộc tính Ám.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Wind" Parent="Item_Forge_Mold_Weapon_Light">
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - Phong[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh năng lực phóng thích ra dải năng lượng cao thuộc tính Phong.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Thunder" Parent="Item_Forge_Mold_Weapon_Light">
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - Lôi[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh năng lực phóng thích ra dải năng lượng cao thuộc tính Lôi.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Water" Parent="Item_Forge_Mold_Weapon_Light">
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - Thủy[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh sinh mệnh năng lực, trị liệu đồng đội, không phải vũ khí tấn công.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Weapon_Soul" Parent="Item_Forge_Mold_Weapon_Light">
+		<Desc>[color=#FF1CAE][Bản vẽ] Pháp trượng - Tử[/color]. Một bản thiết kế Thượng cổ thần khí - bẩm sinh năng lực phóng thích ra dải Tử Linh năng lượng cao.</Desc>
+		<TexPath>Spr/Equip/WeaponSpecial/Light.png</TexPath>
+	</ThingDef>
+
+</List></ThingDefs>

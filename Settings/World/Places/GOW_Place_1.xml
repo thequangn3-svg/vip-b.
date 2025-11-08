@@ -1,0 +1,8 @@
+﻿<Places><List>
+	<Place Name="Place_GOW" Parent="Place_Level2Base">
+		<Location X="1350" Y="1000"/>
+		<Icon>res/Sprs/map/map_xuanwo01</Icon>
+		<DisplayName>Thái sơ bí cảnh</DisplayName>
+		<Desc>Đệ nhất thập đại tuyệt địa Thiên Hương vị diện, tràn đầy nguy hiểm nhưng cũng tràn đầy kỳ ngộ.</Desc>
+	</Place>
+</List></Places>

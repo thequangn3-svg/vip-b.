@@ -1,0 +1,104 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_1">
+		<ThingName>[color=#FF1CAE][Mẫu thiết kế] Pháp y[/color]</ThingName>
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Long lân pháp y[/color].</Desc>
+		<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_2" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Âm hoàn pháp y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_3" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Tẫn diệt pháp y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_4" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Tế thiên pháp y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_5" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Dương hoa vũ y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_6" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Nhật viêm kim bào[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_7" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Hỏa hoán y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_8" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Huyền hải lưu tiên bào[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_9" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] U huyền pháp y[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Clothes_10" Parent="Item_Forge_Mold_Clothes_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Thanh hạc vân thường[/color].</Desc>
+	</ThingDef>
+
+
+
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_1">
+		<ThingName>[color=#FF1CAE][Mẫu thiết kế] Hạ thường[/color]</ThingName>
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Long lân hạ thường[/color].</Desc>
+		<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+		<ElementKind>None</ElementKind>
+		<MaxStack>9999</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>		
+		<Item Lable="Trousers">
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_2" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Âm hoàn hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_3" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Tẫn diệt hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_4" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Tế thiên hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_5" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Dương hoa hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_6" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Nhật viêm hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_7" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Hỏa hoán hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_8" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Huyền hải lưu tiên váy[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_9" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] U huyền hạ thường[/color].</Desc>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Forge_Mold_Trousers_10" Parent="Item_Forge_Mold_Trousers_1">
+		<Desc>[color=#FF1CAE][Mẫu thiết kế] Thanh hạc hạ thường[/color].</Desc>
+	</ThingDef>
+
+</List></ThingDefs>
